@@ -39,7 +39,7 @@
     "semver": "^7.3.7"
   },
   "devDependencies": {
-    "@types/getos": "^3.0.1",
+    "@types/getos": "^3.0.4",
     "@types/jest": "^27.5.0",
     "@types/node": "^17.0.32",
     "@types/semver": "^7.3.9",
